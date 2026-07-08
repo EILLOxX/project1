@@ -47,7 +47,14 @@
 <input type="text" id="name" name="name" value="Enter your full name"><br><br>
 
 <label for="email">Email*</label><br>
-        <input type="email" id="email" name="email" value="your.email@example.com"><br><br>
+        <input type="email" id="email" name="email" value="your.email@example.com">
+         <label for="subject">Subject*</label><br>
+         <select id="subject" name="subject">
+         <option value="medical"> This email is medical in nature</option>
+         <option value="personal"> This email is personal in nature</option>
+         <option value="group"> This email is for a group</option>
+            </select>
+        <br><br>
 
 <label for="message">Message*</label><br>
         <textarea id="message" name="message" value="Type your message here..."></textarea><br><br>
