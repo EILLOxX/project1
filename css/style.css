@@ -26,12 +26,20 @@ nav{
 
 nav a{
     color: #FFFFFF;
+
+    text-decoration: none;
+    display: block;
+    padding: 5px 20px 10px;
 }
 
 nav ul li{
     padding: 5px 25px 25px 5px;
     list-style-type: none;
     display: inline-block;
+}
+
+nav a:hover{
+    background-color: #111827;
 }
 
 main {
@@ -108,12 +116,15 @@ footer{
 padding: 20px 150px 20px;
     background-color: #111827;
     color: #FFFFFF;
+
+
 }
 
 footer a{
     color: #FFFFFF;
     display: -webkit-flex;
     display: flex;
+    text-decoration: none;
 }
 
 footer ul li{
